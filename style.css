@@ -1,0 +1,68 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  background-color: greenyellow;
+}
+.input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 20px;
+  border-radius: 10px 10px 0 0;
+  border: none;
+  font-size: 20px;
+  font-family: cursive;
+}
+.form {
+  position: absolute;
+  top: 30%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  width: 400px;
+  background-color: yellow;
+  border-radius: 10px;
+}
+.li-list {
+  padding: 20px;
+  font-size: large;
+  font-weight: 500;
+  border-top: dotted;
+  border-color: darkgray;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+}
+#div-1 {
+  display: flex;
+}
+.check {
+  padding: 20px;
+  font-size: large;
+  font-weight: 500;
+  border-top: dotted;
+  border-color: darkgray;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  color: darkgray;
+  text-decoration: line-through;
+}
+#icon-div {
+  display: flex;
+  gap: 10px;
+}
+.fa-check {
+  color: green;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+}
+.fa-trash {
+  color: red;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
